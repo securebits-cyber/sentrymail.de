@@ -161,8 +161,8 @@ const CARDS = [
   {
     file: "og/preise.png",
     headline: "Transparente Preise, gestaffelt nach Teamgröße",
-    // 10 € = günstigstes Band (> 2.500 Mitarbeitende), siehe src/lib/pricing.ts
-    subline: "Community kostenlos · Business ab 10 €/Mitarbeiter:in/Jahr",
+    // 10 € = günstigstes Band (> 2.500 Mitarbeiter), siehe src/lib/pricing.ts
+    subline: "Community kostenlos · Business ab 10 €/Mitarbeiter/Jahr",
   },
   {
     file: "og/nis2.png",

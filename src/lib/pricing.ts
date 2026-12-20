@@ -8,10 +8,10 @@
  *
  * Modell: Es gibt ausschließlich Jahrespreise (Jahresabo über Paddle),
  * gestaffelt nach Mitarbeiterzahl. Keine monatliche Abrechnung.
- * Mindestbestellmenge: 25 Nutzer:innen.
+ * Mindestbestellmenge: 25 Nutzer.
  *
  * Zwei Add-ons auf die kostenlose Core-Version:
- *   • Business – der Staffelpreis pro Mitarbeiter:in/Jahr (siehe priceBands).
+ *   • Business – der Staffelpreis pro Mitarbeiter/Jahr (siehe priceBands).
  *   • Enterprise – KEIN eigenständiges Add-on, sondern ein Upgrade auf
  *     Business: fester Aufschlag von +40 % auf den Business-Preis. In Paddle
  *     als zusätzliches „Delta“-Item (nur die 40 % Differenz) abgebildet, das
@@ -59,7 +59,7 @@ export const ENTERPRISE_SURCHARGE = 0.4;
 export interface PriceBand {
   /** Obergrenze Mitarbeiter (inklusive); null = oberstes Band (nach oben offen) */
   maxEmployees: number | null;
-  /** Business-Preis in €/Mitarbeiter:in/Jahr */
+  /** Business-Preis in €/Mitarbeiter/Jahr */
   pricePerEmployeeYearly: number;
   /** Paddle-Preis-ID des Business-Add-ons für dieses Band (PLATZHALTER) */
   paddleBusinessPriceId: string;
@@ -115,7 +115,7 @@ export const priceBands: PriceBand[] = [
   },
 ];
 
-/** Mindestbestellmenge – kleinere Teams zahlen für 25 Nutzer:innen */
+/** Mindestbestellmenge – kleinere Teams zahlen für 25 Nutzer */
 export const MIN_ORDER_EMPLOYEES = 25;
 
 /** Abgerechnete Menge: nie weniger als die Mindestbestellmenge */
@@ -133,7 +133,7 @@ export function bandFor(employees: number): PriceBand {
 }
 
 /**
- * Preis pro Mitarbeiter:in/Jahr für das gewählte Staffel-Band.
+ * Preis pro Mitarbeiter/Jahr für das gewählte Staffel-Band.
  * Mit `enterprise` wird der Enterprise-Aufschlag (+40 %) aufgeschlagen.
  */
 export function perEmployeeYearly(employees: number, enterprise = false): number {
