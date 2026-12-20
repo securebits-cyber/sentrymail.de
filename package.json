@@ -29,6 +29,7 @@
     "wrangler": "^4.156.0"
   },
   "overrides": {
-    "postcss-selector-parser": "6.1.5"
+    "postcss-selector-parser": "6.1.5",
+    "css-what": "8.1.0"
   }
 }
