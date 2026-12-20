@@ -11,7 +11,7 @@ ctaText: Alle Staffelpreise stehen offen auf der Preisseite, inklusive Rechner. 
 disclaimer: "Angaben zu SoSafe geben den öffentlich einsehbaren Stand der Anbieterseite sosafe-awareness.com/pricing im Juli 2026 wieder und beruhen ausschließlich auf dieser Quelle. Für aktuelle und vollständige Informationen wenden Sie sich bitte direkt an den jeweiligen Anbieter. Alle genannten Marken gehören ihren jeweiligen Inhabern."
 faq:
   - question: Ist SentryMail günstiger als SoSafe?
-    answer: "Das lässt sich nicht seriös beantworten, weil SoSafe auf der eigenen Preisseite keine Beträge nennt, sondern zur Anfrage auffordert. Vergleichbar ist nur unsere eigene Seite: Business kostet ab 10 €/Mitarbeiter:in/Jahr, gestaffelt nach Teamgröße, und die Community-Edition ist kostenlos."
+    answer: "Das lässt sich nicht seriös beantworten, weil SoSafe auf der eigenen Preisseite keine Beträge nennt, sondern zur Anfrage auffordert. Vergleichbar ist nur unsere eigene Seite: Business kostet ab 10 €/Mitarbeiter/Jahr, gestaffelt nach Teamgröße, und die Community-Edition ist kostenlos."
   - question: Bietet SoSafe Self-Hosting an?
     answer: Auf der öffentlichen Preisseite macht SoSafe keine Angaben zum Hosting-Modell. Wenn Self-Hosting für Sie eine harte Anforderung ist, klären Sie das bitte direkt mit dem Anbieter – wir wollen für Dritte nichts behaupten, was wir nicht belegen können.
   - question: Wann ist SoSafe die bessere Wahl?

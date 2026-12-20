@@ -4,5 +4,5 @@ icon: mail
 order: 1
 ---
 
-Realistische, anpassbare Kampagnen zeigen Ihren Mitarbeitenden, wie aktuelle
+Realistische, anpassbare Kampagnen zeigen Ihren Mitarbeitern, wie aktuelle
 Angriffe wirklich aussehen – ohne echtes Risiko.

@@ -75,7 +75,7 @@ stattgefunden haben. Kampagnenstatistiken allein sind kein Schulungsnachweis.
 | | Gophish | SentryMail Community | SentryMail Business/Enterprise |
 |---|---|---|---|
 | Lizenz | MIT, Open Source | Open-Source-Kern | Kommerzielle Add-ons |
-| Kosten | kostenlos | kostenlos | ab 10 €/Mitarbeiter:in/Jahr |
+| Kosten | kostenlos | kostenlos | ab 10 €/Mitarbeiter/Jahr |
 | Self-Hosting | ja | ja | ja |
 | Phishing-Kampagnen | ja | ja | ja |
 | Lerninhalte | nein | Grundtrainings | volle Lernpfade |

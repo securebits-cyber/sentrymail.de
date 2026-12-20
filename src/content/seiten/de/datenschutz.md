@@ -49,7 +49,7 @@ graph TD
     end
 
     subgraph Kunde["Verarbeitung durch den Kunden<br/>(eigene Infrastruktur)"]
-        E["Trainings- & Endnutzerdaten<br/>der Mitarbeitenden"]
+        E["Trainings- & Endnutzerdaten<br/>der Mitarbeiter"]
     end
 
     P -- "nur Bestellbestätigung:<br/>E-Mail, Produkt, Transaktions-ID" --> Z
@@ -161,7 +161,7 @@ Bei jeder Lizenzprüfung werden ausschließlich übermittelt und verarbeitet:
 | Zeitstempel | Protokollierung der Prüfung |
 | IP-Adresse (technisch bedingt) | Verbindungsaufbau, Missbrauchsabwehr |
 
-**Ausdrücklich NICHT übermittelt werden:** Namen, E-Mail-Adressen oder sonstige Daten der Mitarbeitenden des Kunden, Trainingsergebnisse, Simulationsdaten, Inhalte jeglicher Art. Die Lizenzprüfung enthält keine Personendaten der Endnutzer.
+**Ausdrücklich NICHT übermittelt werden:** Namen, E-Mail-Adressen oder sonstige Daten der Mitarbeiter des Kunden, Trainingsergebnisse, Simulationsdaten, Inhalte jeglicher Art. Die Lizenzprüfung enthält keine Personendaten der Endnutzer.
 
 **Zweck:** Prüfung der Lizenzgültigkeit, Schutz vor Lizenzmissbrauch, Abwehr von Angriffen auf den Lizenzserver.
 
@@ -173,7 +173,7 @@ Bei jeder Lizenzprüfung werden ausschließlich übermittelt und verarbeitet:
 
 Die eigentliche Anwendung — Phishing-Simulationen, Trainingsinhalte, Auswertungen, Mitarbeiterdaten — läuft vollständig **auf der Infrastruktur des Kunden**. Datenschutzrechtlich Verantwortlicher für diese Verarbeitung ist **ausschließlich der Kunde**. Wir erhalten und verarbeiten diese Daten nicht; ein Auftragsverarbeitungsverhältnis (Art. 28 DSGVO) besteht insoweit nicht.
 
-Mitarbeitende von Kundenunternehmen, die Fragen zu einer Phishing-Simulation oder ihren dabei verarbeiteten Daten haben, wenden sich bitte an ihren **Arbeitgeber** als Verantwortlichen.
+Mitarbeiter von Kundenunternehmen, die Fragen zu einer Phishing-Simulation oder ihren dabei verarbeiteten Daten haben, wenden sich bitte an ihren **Arbeitgeber** als Verantwortlichen.
 
 ---
 

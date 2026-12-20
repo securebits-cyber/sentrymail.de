@@ -7,7 +7,7 @@ ctaSecondary: Auf GitHub ansehen
 note: Entwickelt & vertrieben in Deutschland · DSGVO-konform · NIS2-ready
 ---
 
-SentryMail macht Ihre Mitarbeitenden zur stärksten Verteidigungslinie:
+SentryMail macht Ihre Mitarbeiter zur stärksten Verteidigungslinie:
 realistische Phishing-Simulationen, kurze Trainings mit Aha-Effekt und ein
 Reporting, das Fortschritt belegt. Der Kern ist Open Source und lässt sich
 komplett selbst hosten – Ihre Beschäftigtendaten verlassen Ihr Haus nie.

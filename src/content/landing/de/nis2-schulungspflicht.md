@@ -1,5 +1,5 @@
 ---
-title: NIS2-Schulungspflicht für Mitarbeitende und Geschäftsleitung
+title: NIS2-Schulungspflicht für Mitarbeiter und Geschäftsleitung
 eyebrow: NIS2 & Compliance
 metaTitle: "NIS2-Schulungspflicht: Was Unternehmen umsetzen müssen"
 metaDesc: "Wen die NIS2-Schulungspflicht trifft, was § 30 und § 38 BSIG konkret verlangen, wie Sie Schulungen nachweisen – und wie SentryMail die Nachweise automatisch erzeugt."
@@ -46,7 +46,7 @@ bilden:
 wichtige Einrichtungen zu „grundlegenden Schulungen und
 Sensibilisierungsmaßnahmen im Bereich der Sicherheit in der
 Informationstechnik". Adressiert sind laut BSI alle internen und externen
-Nutzenden der Systeme und Anwendungen – also nicht nur die eigene Belegschaft,
+Nutzer der Systeme und Anwendungen – also nicht nur die eigene Belegschaft,
 sondern etwa auch Dienstleister mit Systemzugang.
 
 **§ 38 Absatz 3 BSIG** verpflichtet die Geschäftsleitungen zusätzlich und
@@ -57,8 +57,8 @@ können muss.
 
 ## Cyberhygiene: die inhaltliche Untergrenze
 
-Der Begriff „Cyberhygiene" beschreibt die Basispraktiken, die jede
-Mitarbeiterin und jeder Mitarbeiter beherrschen sollte. In Awareness-Programmen
+Der Begriff „Cyberhygiene" beschreibt die Basispraktiken, die jeder
+Mitarbeiter beherrschen sollte. In Awareness-Programmen
 sind das üblicherweise:
 
 - **Phishing und Social Engineering** erkennen und melden

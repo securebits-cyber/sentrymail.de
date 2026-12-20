@@ -221,7 +221,7 @@ Während der Lizenzlaufzeit stellt der Anbieter Updates (Fehlerbehebungen, Siche
 
 ### 6.1 Bestimmungsgemäße Nutzung
 
-Die Software dient ausschließlich der **Sensibilisierung und Schulung der eigenen Mitarbeitenden** (bzw. der Mitarbeitenden von Kunden, sofern der Kunde als beauftragter Dienstleister mit entsprechender Befugnis handelt).
+Die Software dient ausschließlich der **Sensibilisierung und Schulung der eigenen Mitarbeiter** (bzw. der Mitarbeiter von Kunden, sofern der Kunde als beauftragter Dienstleister mit entsprechender Befugnis handelt).
 
 **Untersagt ist insbesondere:**
 
@@ -273,7 +273,7 @@ Der Kunde sorgt für die technischen Voraussetzungen gemäß Systemanforderungen
 - Datenverlust, soweit er durch ordnungsgemäße Datensicherung des Kunden (§ 2.4) vermeidbar gewesen wäre
 - Ausfälle der Kundeninfrastruktur
 
-8.4 Die Haftungsbeschränkungen gelten auch zugunsten der Organe, Mitarbeitenden und Erfüllungsgehilfen des Anbieters.
+8.4 Die Haftungsbeschränkungen gelten auch zugunsten der Organe, Mitarbeiter und Erfüllungsgehilfen des Anbieters.
 
 ---
 

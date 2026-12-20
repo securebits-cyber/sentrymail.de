@@ -34,21 +34,21 @@ export const ui = {
     // ── Staffeltabelle (serverseitig gerendert, siehe preise.astro) ───────
     priceTableTitle: "Alle Staffelpreise im Überblick",
     priceTableIntro:
-      "Der Preis pro Mitarbeiter:in sinkt mit der Teamgröße. Angegeben sind Nettopreise pro Mitarbeiter:in und Jahr im Jahresabo.",
-    priceTableEmployees: "Mitarbeitende",
+      "Der Preis pro Mitarbeiter sinkt mit der Teamgröße. Angegeben sind Nettopreise pro Mitarbeiter und Jahr im Jahresabo.",
+    priceTableEmployees: "Mitarbeiter",
     priceTableBusiness: "Business",
     priceTableEnterprise: "Enterprise",
     priceTableFrom: "ab",
-    priceTablePerYear: "je Mitarbeiter:in/Jahr",
+    priceTablePerYear: "je Mitarbeiter/Jahr",
     priceTableNote:
-      "Mindestbestellmenge: {min} Mitarbeitende. Enterprise entspricht Business zuzüglich {surcharge} % Aufschlag und schaltet White-Label, SAML-SSO, SIEM-Export und automatische Pflichtschulungen frei. Die Community-Edition bleibt dauerhaft kostenlos.",
+      "Mindestbestellmenge: {min} Mitarbeiter. Enterprise entspricht Business zuzüglich {surcharge} % Aufschlag und schaltet White-Label, SAML-SSO, SIEM-Export und automatische Pflichtschulungen frei. Die Community-Edition bleibt dauerhaft kostenlos.",
     ariaMobileNav: "Mobile Navigation",
     ariaOpenMenu: "Menü öffnen",
     ariaSwitchLanguage: "Sprache wechseln",
 
     // ── Footer ───────────────────────────────────────────────────────────
     footerTagline:
-      "Security Awareness, die Ihre Mitarbeitenden zur stärksten Verteidigungslinie macht. Entwickelt in Deutschland – DSGVO-konform und NIS2-ready.",
+      "Security Awareness, die Ihre Mitarbeiter zur stärksten Verteidigungslinie macht. Entwickelt in Deutschland – DSGVO-konform und NIS2-ready.",
     footerProduct: "Produkt",
     footerResources: "Ressourcen",
     footerLegal: "Rechtliches",
@@ -126,10 +126,10 @@ export const ui = {
        schon. Länge je Titel unter ~60 Zeichen, damit Google nicht kürzt. */
     metaHomeTitle: "Security Awareness & Phishing-Simulation | SentryMail",
     metaDefaultDesc:
-      "Security-Awareness-Training und Phishing-Simulation aus Deutschland: Open Source im Kern, wahlweise selbst gehostet, DSGVO-konform und passend zur NIS2-Schulungspflicht. Preise transparent ab 10 €/Mitarbeiter:in/Jahr.",
+      "Security-Awareness-Training und Phishing-Simulation aus Deutschland: Open Source im Kern, wahlweise selbst gehostet, DSGVO-konform und passend zur NIS2-Schulungspflicht. Preise transparent ab 10 €/Mitarbeiter/Jahr.",
     metaPricingTitle: "Was kostet Security-Awareness-Training? | SentryMail",
     metaPricingDesc:
-      "Transparente Preise statt Angebot auf Anfrage: Community-Edition kostenlos, Business ab 10 €/Mitarbeiter:in/Jahr gestaffelt nach Teamgröße, Enterprise als Upgrade (+40 %) mit White-Label, SAML-SSO und SIEM-Export.",
+      "Transparente Preise statt Angebot auf Anfrage: Community-Edition kostenlos, Business ab 10 €/Mitarbeiter/Jahr gestaffelt nach Teamgröße, Enterprise als Upgrade (+40 %) mit White-Label, SAML-SSO und SIEM-Export.",
     metaFeaturesTitle: "Funktionen: Phishing-Simulation & Trainings | SentryMail",
     metaFeaturesDesc:
       "Phishing-Simulationen, Micro-Trainings, Reporting und LMS-Pflichtschulungen im Überblick – und welche Funktionen die kostenlose Core-Version, Business und Enterprise freischalten.",
@@ -140,7 +140,7 @@ export const ui = {
     priceFree: "Kostenlos",
     priceFreeSub: "für immer, self-hosted",
     priceFrom: "ab",
-    pricePerEmployeeYear: "/ Mitarbeiter:in / Jahr",
+    pricePerEmployeeYear: "/ Mitarbeiter / Jahr",
     priceBusinessSub: "Jahresabo, gestaffelt nach Mitarbeiterzahl",
     priceEnterpriseSub: "Business + 40 % – nur als Upgrade zum Business-Add-on",
     ctaGithub: "Auf GitHub starten",
@@ -157,22 +157,22 @@ export const ui = {
     comingSoonGithubCta: "Kostenlose Core-Version auf GitHub",
 
     // ── Preisrechner (PriceCalculator.tsx) ───────────────────────────────
-    calcLabel: "Wie viele Mitarbeitende hat Ihr Unternehmen?",
+    calcLabel: "Wie viele Mitarbeiter hat Ihr Unternehmen?",
     calcSliderAria: "Mitarbeiterzahl wählen",
     calcEnterpriseToggle: "Enterprise-Add-on hinzufügen (+40 %)",
     calcEnterpriseHint:
       "Enthält White-Label, SAML-SSO, SIEM-Export und KI-Risikobewertung. Nur zusammen mit dem Business-Add-on buchbar.",
     calcEnterpriseIncluded: "inkl. Enterprise-Upgrade (+40 % auf den Business-Preis)",
-    calcPricePerEmployee: "Preis pro Mitarbeiter:in",
+    calcPricePerEmployee: "Preis pro Mitarbeiter",
     calcPerYear: "/Jahr",
     calcYearlyTotal: "Jahresabo gesamt",
     calcBelowMin:
-      "Mindestbestellmenge: {min} Nutzer:innen – der Preis wird für {min} berechnet.",
+      "Mindestbestellmenge: {min} Nutzer – der Preis wird für {min} berechnet.",
     calcDisclaimer:
-      "Abrechnung jährlich über Paddle · Mindestbestellmenge {min} Nutzer:innen · Preise zzgl. USt., Paddle weist die korrekte Steuer im Checkout aus",
-    calcCheckoutBtn: "Jahresabo für {n} Mitarbeitende starten",
+      "Abrechnung jährlich über Paddle · Mindestbestellmenge {min} Nutzer · Preise zzgl. USt., Paddle weist die korrekte Steuer im Checkout aus",
+    calcCheckoutBtn: "Jahresabo für {n} Mitarbeiter starten",
     calcCheckoutBtnEnterprise:
-      "Business + Enterprise für {n} Mitarbeitende starten",
+      "Business + Enterprise für {n} Mitarbeiter starten",
   },
 
   en: {
